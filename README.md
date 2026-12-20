@@ -302,27 +302,20 @@ Examines seller-level performance and geographical patterns to understand variat
 
 ## 🖼️ Dashboard Preview
 
-The following screenshots showcase the five interactive Power BI dashboard pages developed as part of this project.
-
 ### 🏠 Home Page
-
-![Home Page](Images/home-page.png)
+![Home Page](home-page.png)
 
 ### 📊 Executive Overview
-
-![Executive Overview](Images/executive-overview.png)
+![Executive Overview](executive-overview.png)
 
 ### 🚚 Delivery Performance & Delays Analysis
-
-![Delivery Performance](Images/delivery-performance.png)
+![Delivery Performance](delivery-performance.png)
 
 ### 👥 Customer Experience
-
-![Customer Experience](Images/customer-experience.png)
+![Customer Experience](customer-experience.png)
 
 ### 🏪 Sellers & Regional Analysis
-
-![Sellers and Regional Analysis](Images/sellers-regional-analysis.png)
+![Sellers and Regional Analysis](sellers-regional-analysis.png)
 
 ---
 
